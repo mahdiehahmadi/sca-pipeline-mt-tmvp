@@ -1,0 +1,247 @@
+{
+  "config": {
+    "tvla_threshold": 4.5,
+    "n_control_traces": 5000,
+    "nicv_subset_size": 5000,
+    "nicv_repeats": 3,
+    "poi_k": 800,
+    "poi_overlap_min": 0.5,
+    "cpa_traces": 20000,
+    "cpa_blocks": [
+      [
+        0,
+        32
+      ]
+    ],
+    "k_offset": 2,
+    "cpa_min_acc": 0.1,
+    "do_wrong_label_check": true,
+    "do_random_vs_random_tvla": true,
+    "do_random_poi_cpa": true,
+    "seed": 42
+  },
+  "dataset_fixed": {
+    "checked_files": 10,
+    "trace_lengths": [
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000
+    ],
+    "trace_length_unique": [
+      20000
+    ],
+    "f_shapes": [
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ]
+    ],
+    "g_shapes": [
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ]
+    ]
+  },
+  "dataset_random": {
+    "checked_files": 10,
+    "trace_lengths": [
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000,
+      20000
+    ],
+    "trace_length_unique": [
+      20000
+    ],
+    "f_shapes": [
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ]
+    ],
+    "g_shapes": [
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ],
+      [
+        509
+      ]
+    ]
+  },
+  "tvla_fixed_vs_random": {
+    "n_fixed": 5000,
+    "n_rand": 5000,
+    "exceed_points": 1971,
+    "max_abs_t": 14.263741939451796,
+    "first_exceed": 17
+  },
+  "tvla_random_vs_random": {
+    "n_a": 2500,
+    "n_b": 2500,
+    "exceed_points": 0,
+    "max_abs_t": 4.01139295142376
+  },
+  "nicv_poi_stability": {
+    "repeats": 3,
+    "subset_size": 5000,
+    "poi_k": 800,
+    "top_nicv_values": [
+      0.06350116706895648,
+      0.07364076889035863,
+      0.0775440314968563
+    ],
+    "pairwise_overlap_frac": [
+      0.72875,
+      0.67625,
+      0.66375
+    ],
+    "overlap_min": 0.66375,
+    "overlap_ok": true
+  },
+  "cpa_real_pois": {
+    "n_traces": 20000,
+    "acc": 0.46875,
+    "ok": 15,
+    "total": 32,
+    "gap_median": null,
+    "ratio_median": null
+  },
+  "cpa_wrong_labels": {
+    "n_traces": 20000,
+    "acc": 0.34375,
+    "ok": 11,
+    "total": 32,
+    "gap_median": null,
+    "ratio_median": null
+  },
+  "cpa_random_pois": {
+    "n_traces": 20000,
+    "acc": 0.28125,
+    "ok": 9,
+    "total": 32,
+    "gap_median": null,
+    "ratio_median": null
+  },
+  "checks": {
+    "tvla_positive_has_leak": true,
+    "tvla_negative_low_fp": true,
+    "nicv_poi_overlap_ok": true,
+    "cpa_real_above_floor": true
+  }
+}

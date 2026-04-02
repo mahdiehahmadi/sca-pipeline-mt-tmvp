@@ -1,0 +1,34 @@
+================================================================================
+TASK 3: STATISTICAL LEAKAGE ANALYSIS REPORT (NEW DATASET)
+Updated for separated fixed/ and random/ traces
+================================================================================
+
+TVLA RESULTS (Test Vector Leakage Assessment)
+--------------------------------------------------------------------------------
+Total leakage points detected: 5312
+Leakage percentage: 26.6%
+Leakage in ROI (samples 1000-14500): 4707
+Max |t| score: 16.61
+Mean |t| score: 3.5382
+TVLA threshold: |t| >= 4.5
+
+NICV RESULTS (Normalized Inter-Class Variance)
+--------------------------------------------------------------------------------
+Max NICV score: 0.014717
+Mean NICV score: 0.003456
+NICV peaks detected: 851
+NICV std deviation: 0.001665
+
+LEAKAGE MODEL VALIDATION
+--------------------------------------------------------------------------------
+Hamming Weight model average |correlation|: 0.0214
+
+CONFIGURATION (NEW DATASET)
+--------------------------------------------------------------------------------
+Fixed traces directory: ./fixed/
+Random traces directory: ./random/
+Samples per trace: 20000
+ROI: [1000, 14500]
+TVLA threshold: 4.5
+
+================================================================================
